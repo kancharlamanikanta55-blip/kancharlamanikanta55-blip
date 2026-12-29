@@ -1,4 +1,4 @@
-# Hi 👋, I'm Udaya Chandra
+# Hi 👋, I'm Manikanta Kancharla
 
 ### Full Stack Developer | Java | Spring Boot | React.js | MySQL
 
